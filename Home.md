@@ -1,1 +1,1 @@
-Welcome to the riotjs wiki!
+Documentation and more information on https://muut.com/riotjs/
