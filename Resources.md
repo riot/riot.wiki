@@ -1,0 +1,7 @@
+- [rg](https://github.com/RiotGear/rg) The open source component library for RiotJS
+- [RiotControl](https://github.com/jimsparkman/RiotControl) Event Controller / Dispatcher For RiotJS, Inspired By Flux
+- [RiotTS](https://github.com/nippur72/RiotTS) RiotJS for TypeScript
+- [prestui](https://github.com/Scritik/prestui) RiotJS-based UI library for PrestaShop
+- [riotjs-loader](https://github.com/esnunes/riotjs-loader) riotjs module loader for webpack
+- [riotjs-rails](https://github.com/adambutler/riotjs-rails) A simple asset-pipeline wrapper for riot.js by moot
+- [riotjs-todomvc](https://github.com/3den/riotjs-todomvc) TodoMVC for Riot JS
