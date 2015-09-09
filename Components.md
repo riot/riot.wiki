@@ -1,2 +1,3 @@
 - [`riot-ss`](https://github.com/rwu823/riot-ss) Riot SVG Sprite Component
 - [`riot-hi-text`](https://github.com/rwu823/riot-hi-text) The highlight text compontent for Riot.js
+- [`Riot Routehandler](https://github.com/crisward/riot-routehandler) Simple ui-router
