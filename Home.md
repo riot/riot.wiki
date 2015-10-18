@@ -1,3 +1,3 @@
-Documentation and more information on https://muut.com/riotjs/
+Documentation and more information on http://riotjs.com/
 
-Discussions and forums https://muut.com/riotjs/forum/
+Discussions and forums http://riotjs.com/forum/
