@@ -11,5 +11,4 @@ Be careful with the enter/update style inside a riot update. On his great tutori
         foos.attr("width", "100px");
     });
 
-You should modify the last line to 
-    foos.merge(newFoos).attr("width", "100px");
+You should modify the last line to `foos.merge(newFoos).attr("width", "100px");`
