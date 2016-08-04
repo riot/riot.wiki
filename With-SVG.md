@@ -5,6 +5,7 @@ Scalable Vector Graphics: https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
 ## SVG attributes inside a Riot custom-tag
 
 If you use Riot expressions for SVG attributes inside a Riot custom-tag, like in the following code:
+
     <mytag>
         <svg width={myWidth} ></svg>
     </mytag>
